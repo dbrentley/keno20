@@ -8,7 +8,33 @@ Copy a complete block using its copy button, then click **IMPORT** in the game. 
 
 Simulation labels describe past results, not guaranteed payouts. All seven-spot sets have the same expected return.
 
-**Jump to a group**
+## Lowest volatility by the math
+
+[Jump to all pattern groups](#all-pattern-groups)
+
+**06 Straight** has the smallest payout swings of all 42 sets. For seven spots, **25 Balanced 80** has the lowest possible volatility: no two cards share more than one number.
+
+| Lowest volatility | Jump to cards | Payout SD (credits) | Expected return |
+| --- | --- | ---: | ---: |
+| Overall and 4 spots | [06 Straight](#pattern-06) | 25.62 | 94.785% |
+| 5 spots | [10 Cross](#pattern-10) | 96.49 | 94.945% |
+| 7 spots | [25 Balanced 80](#pattern-25) | 162.63 | 94.918% |
+
+### Five lowest-volatility 7-spot sets
+
+| Rank | Jump to cards | Payout SD (credits) |
+| ---: | --- | ---: |
+| 1 | [25 Balanced 80](#pattern-25) | 162.63 |
+| 2 | [42 Circular 80 — 3 shared](#pattern-42) | 163.42 |
+| 3 | [27 Circular 40 — 3 shared](#pattern-27) | 163.99 |
+| 4 | [26 Circular 40 — 2 shared](#pattern-26) | 164.13 |
+| 5 | [31 Linear — 4 shared](#pattern-31) | 165.85 |
+
+For comparison, [38 Fixed core — 6 common](#pattern-38) has the **highest** volatility in the library (412.92 credits). Its expected return is identical to Balanced 80’s.
+
+**How to read the numbers:** SD is the standard deviation of the total payout per draw with 1 credit on each of 20 cards. It is calculated from draw probabilities and card overlap, not estimated from simulation. Lower SD means smaller swings overall, not better odds of finishing ahead. The library has just one 8-spot and one 9-spot set, so neither has a same-size comparison.
+
+## All pattern groups
 
 - [Original layouts (7 spots)](#original-layouts-7-spots)
 - [4-spot shapes](#4-spot-shapes)
@@ -150,6 +176,8 @@ Simulation labels describe past results, not guaranteed payouts. All seven-spot 
 20: 64, 65, 74, 75
 ```
 
+<a id="pattern-06"></a>
+
 ### 06 - Straight (4 spots) | Lowest exact volatility 01-24 | SD 25.62 credits
 
 ```text
@@ -251,6 +279,8 @@ Simulation labels describe past results, not guaranteed payouts. All seven-spot 
 ```
 
 ## 5-spot shapes
+
+<a id="pattern-10"></a>
 
 ### 10 - Cross (5 spots) | Lowest exact 5-spot volatility 01-24 | SD 96.49 credits
 
@@ -633,6 +663,8 @@ Simulation labels describe past results, not guaranteed payouts. All seven-spot 
 
 ## Balanced (7 spots)
 
+<a id="pattern-25"></a>
+
 ### 25 - Balanced 80 - no repeated pairs (7 spots) | Minimum possible 7-spot volatility (20 equal bets) | SD 162.63 credits
 
 ```text
@@ -660,6 +692,8 @@ Simulation labels describe past results, not guaranteed payouts. All seven-spot 
 
 ## Circular (7 spots)
 
+<a id="pattern-26"></a>
+
 ### 26 - Circular 40 - 2 shared (7 spots)
 
 ```text
@@ -684,6 +718,8 @@ Simulation labels describe past results, not guaranteed payouts. All seven-spot 
 19: 8, 9, 11, 20, 37, 38, 39
 20: 1, 10, 11, 13, 22, 39, 40
 ```
+
+<a id="pattern-27"></a>
 
 ### 27 - Circular 40 - 3 shared (7 spots)
 
@@ -810,6 +846,8 @@ Simulation labels describe past results, not guaranteed payouts. All seven-spot 
 20: 58, 59, 60, 1, 2, 3, 4
 ```
 
+<a id="pattern-42"></a>
+
 ### 42 - Circular 80 - 3 shared (7 spots) | Lowest exact volatility among tested circular sets | SD 163.42 credits
 
 ```text
@@ -861,6 +899,8 @@ Simulation labels describe past results, not guaranteed payouts. All seven-spot 
 19: 12, 13, 14, 15, 16, 17, 18
 20: 17, 18, 19, 20, 21, 22, 23
 ```
+
+<a id="pattern-31"></a>
 
 ### 31 - Linear - 4 shared (7 spots)
 
@@ -1013,6 +1053,8 @@ Simulation labels describe past results, not guaranteed payouts. All seven-spot 
 19: 1, 2, 3, 4, 5, 42, 43
 20: 1, 2, 3, 4, 5, 44, 45
 ```
+
+<a id="pattern-38"></a>
 
 ### 38 - Fixed core - 6 common (7 spots) | Largest observed single payout 01-42: 67,642 credits in fresh 5M draws | Highest 7-spot volatility tested
 
